@@ -1,0 +1,14 @@
+{
+  "name": "Drop Effect Only",
+  "description": "Infinite rain drop effect animation",
+  "text": "VCL",
+  "fps": 30,
+  "duration_per_effect": 999999,
+  "fonts": [
+    "alpha"
+  ],
+  "font_scale_factor": 1,
+  "animation_sequence": [
+    "drop"
+  ]
+}

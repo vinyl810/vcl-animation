@@ -1,0 +1,30 @@
+{
+  "name": "Original Full Animation Set",
+  "description": "Original configuration with all 17 effects",
+  "text": "VCL",
+  "fps": 30,
+  "duration_per_effect": 5.0,
+  "fonts": [
+    "alpha"
+  ],
+  "font_scale_factor": 1,
+  "animation_sequence": [
+    "rainbow_wave",
+    "wave_motion",
+    "pulse",
+    "neon_glow",
+    "bounce",
+    "scan_line",
+    "spiral",
+    "stars",
+    "fire",
+    "drop",
+    "matrix_rain",
+    "typewriter",
+    "fade",
+    "color_wave",
+    "glitch",
+    "particle_explosion",
+    "zoom"
+  ]
+}

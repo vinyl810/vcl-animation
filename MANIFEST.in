@@ -1,0 +1,13 @@
+# Include configuration files
+include README.md
+include LICENSE
+include requirements.txt
+recursive-include configs *.json
+recursive-include configs *.md
+
+# Exclude unnecessary files
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*
+global-exclude *.swp
+global-exclude .DS_Store

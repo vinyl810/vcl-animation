@@ -1,0 +1,20 @@
+{
+  "name": "Smooth Effects Only",
+  "description": "No shaking or flickering effects - only smooth animations",
+  "text": "VCL",
+  "fps": 30,
+  "duration_per_effect": 5.0,
+  "fonts": [
+    "alpha"
+  ],
+  "font_scale_factor": 1,
+  "animation_sequence": [
+    "rainbow_wave",
+    "drop",
+    "gradient_shift",
+    "aurora",
+    "flow",
+    "color_wave",
+    "spiral"
+  ]
+}
